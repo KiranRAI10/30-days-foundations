@@ -10,3 +10,6 @@ Covered the role of semicolons as explicit statement terminators, Automatic Semi
 
 ## Day 4 — 2026-12-29
 Covered JavaScript comments and practiced running the TeacherBot console drill. Learned single-line (`//`) and multi-line (`/* ... */`) comment syntax, focusing comments on explaining why code or constraints exist rather than narrating obvious lines or masking messy logic that should be refactored.
+
+## Day 5 — 2026-12-30
+Completed two JavaScript console drills: a coding fun fact bot and a Mad Libs-style story generator. Practiced declaring multiple `let` variables in one statement, reassigning `codingFact` and story variables across multiple outputs, building sentences with string concatenation, and using `const` for the final composed story strings.
