@@ -13,3 +13,6 @@ Covered JavaScript comments and practiced running the TeacherBot console drill. 
 
 ## Day 5 — 2026-12-30
 Completed two JavaScript console drills: a coding fun fact bot and a Mad Libs-style story generator. Practiced declaring multiple `let` variables in one statement, reassigning `codingFact` and story variables across multiple outputs, building sentences with string concatenation, and using `const` for the final composed story strings.
+
+## Day 6 — 2026-12-31
+Covered dynamic typing in JavaScript and how it compares to statically typed languages (such as C#, C++, and Java), where types are declared upfront and cannot change freely. Also covered the `typeof` operator for inspecting runtime types and the legacy `typeof null` quirk, which returns `"object"` due to early implementation details.
