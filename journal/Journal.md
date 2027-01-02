@@ -19,3 +19,6 @@ Covered dynamic typing in JavaScript and how it compares to statically typed lan
 
 ## Day 7 — 2027-01-01
 Covered zero-based bracket notation for reading characters from strings (including `length - 1` for the last character and combining slices via concatenation), along with escape sequences for newlines (`\n`) and escaping quotes or backslashes (`\"`, `\'`, `\\`) inside string literals.
+
+## Day 8 — 2027-01-02
+Covered JavaScript template literals (backticks, `${...}` string interpolation, embedded expressions, and multiline strings without `\n`), substring searching with `indexOf()` (case sensitivity, `-1` when missing, and optional start-index arguments), and browser `prompt()` dialogs (message/default arguments, `null` on cancel, blocking execution, and why modern apps rarely use it).
