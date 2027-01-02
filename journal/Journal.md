@@ -16,3 +16,6 @@ Completed two JavaScript console drills: a coding fun fact bot and a Mad Libs-st
 
 ## Day 6 — 2026-12-31
 Covered dynamic typing in JavaScript and how it compares to statically typed languages (such as C#, C++, and Java), where types are declared upfront and cannot change freely. Also covered the `typeof` operator for inspecting runtime types and the legacy `typeof null` quirk, which returns `"object"` due to early implementation details.
+
+## Day 7 — 2027-01-01
+Covered zero-based bracket notation for reading characters from strings (including `length - 1` for the last character and combining slices via concatenation), along with escape sequences for newlines (`\n`) and escaping quotes or backslashes (`\"`, `\'`, `\\`) inside string literals.
